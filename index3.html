@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VetCare — Clinique vétérinaire</title>
+  <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+  <header class="header">
+    <div class="nav-container">
+      <a class="logo" href="#">VetCare</a>
+
+      <nav class="navigation" aria-label="Navigation principale">
+        <a href="#">Accueil</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+        <a href="#">Équipes</a>
+        <a href="#">Rendez-vous</a>
+      </nav>
+
+      <button class="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image-wrapper">
+        <img src="vetcare-hero.png"
+             alt="Chien, chat et lapin dans la clinique vétérinaire VetCare">
+      </div>
+    </section>
+
+    <section class="intro">
+      <h1>Clinique vétérinaire VetCare</h1>
+      <a href="#" class="cta">Prendre un rendez vous</a>
+    </section>
+  </main>
+
+  <script>
+    const toggle = document.querySelector(".menu-toggle");
+    const nav = document.querySelector(".navigation");
+
+    toggle.addEventListener("click", () => {
+      nav.classList.toggle("open");
+    });
+  </script>
+</body>
+</html>
